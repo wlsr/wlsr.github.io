@@ -4,34 +4,55 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
+<html lang="en">
 
-<body>
-	<html>
+<head>
+	<title>Leonardo Siangas Revollo | Backend, Automation &amp; Data Engineer</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description"
+		content="Portfolio of Leonardo Siangas Revollo — Software Engineer specializing in Distributed Systems, REST/gRPC microservices, Temporal, Playwright automation, and Data Engineering." />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/custom.css" />
+	<noscript>
+		<link rel="stylesheet" href="assets/css/noscript.css" />
+	</noscript>
+</head>
 
-	<head>
-		<title>Portfolio LSR</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript>
-			<link rel="stylesheet" href="assets/css/noscript.css" />
-		</noscript>
-	</head>
+<body class="is-preload" data-page-title="index.title">
 
-	<body class="is-preload">
+	<!-- Language Switcher -->
+	<div class="lang-switcher" role="group" aria-label="Language selector">
+		<button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+		<button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+	</div>
 
-		<!-- Wrapper -->
-		<div id="wrapper" class="fade-in">
-			<img src="https://visitor-badge.laobi.icu/badge?page_id=wlsr.github.io_v1" />
+	<!-- Wrapper -->
+	<div id="wrapper" class="fade-in">
+
 		<!-- Intro -->
 		<div id="intro">
-			<h1>Portfolio</h1>
-			<h2 style="color: rgb(9, 172, 23)">Leonardo Siangas Revollo</h2>
-			<h3>System Engineer | Data Engineer</h3>
-			<p> Skills in Web Scraping, JavaScript, Python, SQL, , Airflow, GitHub and AWS <a
-					href="https://www.linkedin.com/in/leonardo-siangas-revollo/">@LeonardoSiangas</a>
+			<h1 data-i18n="intro.h1">Portfolio</h1>
+			<h2 class="brand-name">Leonardo Siangas Revollo</h2>
+			<p class="intro-role" data-i18n="intro.role">Software Engineer &bull; Distributed Systems &bull; Automation &amp; Data</p>
+			<p class="intro-summary" data-i18n-html="intro.summary">
+				Building resilient microservices with <strong>REST</strong>, <strong>gRPC/Protobuf</strong>,
+				<strong>Temporal</strong> workflows, and <strong>Saga</strong> compensations — plus
+				<strong>Playwright</strong> happy-path automation, data pipelines, and daily AI-assisted development
+				with full ownership of architecture and quality.
+			</p>
+			<div class="intro-badges">
+				<span class="intro-pill status-pill"><span class="status-dot"></span> <span data-i18n="intro.pill.role">Open to Opportunities</span></span>
+				<span class="intro-pill"><i class="devicon-java-plain colored"></i> Java &bull; Quarkus</span>
+				<span class="intro-pill"><i class="devicon-grpc-plain"></i> gRPC &bull; Protobuf</span>
+				<span class="intro-pill"><i class="fas fa-project-diagram" style="color:#34d399;"></i> Temporal &bull; Saga</span>
+				<span class="intro-pill"><i class="devicon-playwright-plain colored"></i> Playwright E2E</span>
+				<span class="intro-pill"><i class="devicon-apachekafka-original"></i> Kafka &bull; PostgreSQL</span>
+				<span class="intro-pill"><i class="devicon-python-plain colored"></i> Python &bull; FastAPI</span>
+			</div>
 			<ul class="actions">
-				<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
+				<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly" data-i18n="intro.continue">Continue</a></li>
 			</ul>
 		</div>
 
@@ -43,197 +64,545 @@
 		<!-- Nav -->
 		<nav id="nav">
 			<ul class="links">
-				<li class="active"><a href="#">Projects</a></li>
-				<li><a href="about.html">About Me</a></li>
+				<li class="active"><a href="index.html" data-i18n="nav.portfolio">Portfolio</a></li>
+				<li><a href="#experience" class="scrolly" data-i18n="nav.experience">Experience</a></li>
+				<li><a href="#skills" class="scrolly" data-i18n="nav.skills">Skills</a></li>
+				<li><a href="#projects" class="scrolly" data-i18n="nav.projects">Projects</a></li>
+				<li><a href="about.html" data-i18n="nav.about">About Me</a></li>
 			</ul>
 			<ul class="icons">
-				<li><a href="https://www.linkedin.com/in/leonardo-siangas-revollo/"
-						class="icon brands alt fa-linkedin"><span class="label">Linkedin</span></a></li>
-				<li><a href="https://github.com/wlsr" class="icon brands alt fa-github"><span
-							class="label">GitHub</span></a></li>
-				<li><a href="https://wa.me/59179968653" class="icon brands alt fa-whatsapp"><span
-							class="label">Whastapp</span></a></li>
+				<li><a href="https://www.linkedin.com/in/leonardo-siangas-revollo/" target="_blank" rel="noopener noreferrer"
+						class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+				<li><a href="https://github.com/wlsr" target="_blank" rel="noopener noreferrer"
+						class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+				<li><a href="https://wa.me/59179968653" target="_blank" rel="noopener noreferrer"
+						class="icon brands alt fa-whatsapp"><span class="label">WhatsApp</span></a></li>
 			</ul>
 		</nav>
 
 		<!-- Main -->
 		<div id="main">
 
-			<!-- Featured Post -->
-			<article class="post featured">
-				<header class="">
-					<span class="date"><br /></span>
-					<h2>My skills</h2>
-				</header>
-				<center><a class="image main"><img src="images/skills-2.png" style="height: 20%; width: 70%;"
-							alt="" /></a></center>
-			</article>
+			<!-- Experience Timeline -->
+			<section id="experience" class="section-block">
+				<div class="section-heading">
+					<span class="section-eyebrow" data-i18n="exp.eyebrow">Career Path</span>
+					<h2 data-i18n="exp.heading">Professional Experience</h2>
+					<p data-i18n="exp.subtitle">From banking infrastructure and data engineering to distributed backend microservices.</p>
+				</div>
 
-			<!-- Posts -->
-			<section class="posts">
-				<article>
-					<header>
-						<span class="date"></span>
-						<h2>Apify E-commerce Scraper (Crawler)</h2>
-					</header>
-					<a href="https://deepnote.com/app/film-data-management-project/Data-cleaning-with-Pandas-9fedf1da-d519-4e3a-9f03-5cc227c7f4f5"
-						class="image fit"><img src="images/exampleCheerioApify.png" alt="" /></a>
-					<ul class="features-list">
-						<li>Dynamic pagination detection (no hardcoded pages)</li>
-						<li>Request queue orchestration with Apify</li>
-						<li>Structured data extraction via LD+JSON parsing</li>
-						<li>Keyword-based filtering (noise reduction)</li>
-						<li>Robust error handling (404 + JSON parsing fallback)</li>
-						<li>Proxy rotation (Apify proxy) and Retry logic</li>
-						<li>Normalized output schema (ready for pipelines)</li>
-					</ul>
-					<ul class="actions special">
-						<li><a href="https://console.apify.com/view/runs/bYmCgA6iPs3pZKE8D" class="button">View Live
-								Scraper</a></li>
-					</ul>
-				</article>
-				<article>
-					<header>
-						<span class="date"></span>
-						<h2>Rating movies data cleaning with pandas</h2>
-					</header>
-					<a href="https://deepnote.com/app/film-data-management-project/Data-cleaning-with-Pandas-9fedf1da-d519-4e3a-9f03-5cc227c7f4f5"
-						class="image fit"><img src="images/clean-pandas.png" alt="" /></a>
-					<p>This project, conducted in Deepnote, aimed to prepare movie data for a more precise and
-						coherent analysis, where the data is standardized to improve the dataset's quality.</p>
-					<ul class="actions special">
-						<li><a href="https://deepnote.com/app/film-data-management-project/Data-cleaning-with-Pandas-9fedf1da-d519-4e3a-9f03-5cc227c7f4f5"
-								class="button">View Project</a></li>
-					</ul>
-				</article>
+				<div class="timeline">
+					<!-- Role 1 -->
+					<article class="timeline-item is-current">
+						<div class="timeline-header">
+							<div class="timeline-title">
+								<h3 data-i18n="exp.1.title">Software Developer – Backend</h3>
+								<span class="timeline-company">TSB (Trilogy Software Bolivia)</span>
+							</div>
+							<span class="timeline-date"><span class="status-dot"></span> <span data-i18n="exp.1.date">06/2026 – Present</span></span>
+						</div>
+						<ul class="timeline-bullets">
+							<li data-i18n-html="exp.1.b1">Build <strong>REST/gRPC</strong> microservices (TM Forum ODA) orchestrated with <strong>Temporal</strong> workflows and <strong>Saga</strong> rollbacks.</li>
+							<li data-i18n-html="exp.1.b2">Ship with <strong>Quarkus</strong>, <strong>Kafka</strong>, <strong>Debezium</strong>, Outbox, PostgreSQL, Azure DevOps, and AI-assisted workflows.</li>
+						</ul>
+						<div class="tag-list" style="margin-top: 0.75rem;">
+							<span class="tag tag-accent"><i class="devicon-quarkus-plain colored"></i> Quarkus</span>
+							<span class="tag tag-accent"><i class="devicon-grpc-plain"></i> gRPC / Protobuf</span>
+							<span class="tag tag-accent"><i class="fas fa-project-diagram"></i> Temporal</span>
+							<span class="tag"><i class="fas fa-undo-alt"></i> Saga</span>
+							<span class="tag"><i class="devicon-apachekafka-original"></i> Kafka</span>
+							<span class="tag"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+							<span class="tag"><i class="devicon-azuredevops-plain colored"></i> Azure DevOps</span>
+						</div>
+					</article>
 
-				<article>
-					<header>
-						<span class="date"></span>
-						<h2> (EL) Exchange rates Extraction and Loading </h2>
-					</header>
-					<a href="https://github.com/wlsr/bcb-data-scraper.git" class="image fit"><img
-							src="images/extract_bcb.PNG" alt="" /></a>
-					<p>Extract financial data from the Central Bank of Bolivia's website, processes them. It is
-						designed to automate data extraction, cleaning, and merging for further analysis. This
-						process is part of the ELT pipeline.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/wlsr/bcb-data-scraper.git" class="button">View Project</a>
-						</li>
-					</ul>
-				</article>
+					<!-- Role 2 -->
+					<article class="timeline-item">
+						<div class="timeline-header">
+							<div class="timeline-title">
+								<h3 data-i18n="exp.2.title">Software Engineer (DAX)</h3>
+								<span class="timeline-company">TSB (Trilogy Software Bolivia)</span>
+							</div>
+							<span class="timeline-date" data-i18n="exp.2.date">01/2025 – 05/2026</span>
+						</div>
+						<ul class="timeline-bullets">
+							<li data-i18n-html="exp.2.b1">Led scraping infrastructure for global e-commerce sites using <strong>Apify</strong>, <strong>Puppeteer</strong>, and <strong>Cheerio</strong>.</li>
+						</ul>
+						<div class="tag-list" style="margin-top: 0.75rem;">
+							<span class="tag"><i class="fas fa-spider"></i> Apify</span>
+							<span class="tag"><i class="devicon-puppeteer-plain colored"></i> Puppeteer</span>
+							<span class="tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+							<span class="tag"><i class="fas fa-shield-alt"></i> Anti-bot</span>
+						</div>
+					</article>
 
-				<article>
-					<header>
-						<span class="date"></span>
-						<h2> (T) Exchange rates Transformation</h2>
-					</header>
-					<a href="https://github.com/wlsr/transform_bcb_data.git" class="image fit"><img
-							src="images/transform_exchanges_bcb.PNG" alt="" /></a>
-					<p>The transformation phase is designed to create view models that restructure and normalize the
-						data using DBT, making it ready for analysis </p>
-					<ul class="actions special">
-						<li><a href="https://github.com/wlsr/transform_bcb_data.git" class="button">View Project</a>
-						</li>
-					</ul>
-				</article>
+					<!-- Role 3 -->
+					<article class="timeline-item">
+						<div class="timeline-header">
+							<div class="timeline-title">
+								<h3 data-i18n="exp.3.title">Software Developer</h3>
+								<span class="timeline-company">AXON</span>
+							</div>
+							<span class="timeline-date" data-i18n="exp.3.date">12/2023 – 04/2024</span>
+						</div>
+						<ul class="timeline-bullets">
+							<li data-i18n-html="exp.3.b1">Migrated legacy banking APIs from <strong>SOAP/C# to REST</strong> (<strong>Python/FastAPI</strong>), integrated with Informix and 4GL.</li>
+						</ul>
+						<div class="tag-list" style="margin-top: 0.75rem;">
+							<span class="tag"><i class="devicon-python-plain colored"></i> Python</span>
+							<span class="tag"><i class="devicon-fastapi-plain colored"></i> FastAPI</span>
+							<span class="tag"><i class="fas fa-exchange-alt"></i> SOAP → REST</span>
+							<span class="tag"><i class="fas fa-database"></i> Informix / 4GL</span>
+						</div>
+					</article>
 
-				<article>
-					<header>
-						<span class="date"></span>
-						<h2> (V) Exchange rates visualizations </h2>
-					</header>
-					<a href="https://github.com/wlsr/transform_bcb_data/tree/main/reports" class="image fit"><img
-							src="images/Visualitation.PNG" alt="" /></a>
-					<p>This dashboard in Power BI provides interactive analysis and visualizations of currency
-						exchange rates, allowing for insights into trends, stability, and volatility.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/wlsr/transform_bcb_data/tree/main/reports" class="button">View
-								Project</a></li>
-					</ul>
-				</article>
-				<article></article>
+					<!-- Role 4 -->
+					<article class="timeline-item">
+						<div class="timeline-header">
+							<div class="timeline-title">
+								<h3 data-i18n="exp.4.title">Software Developer</h3>
+								<span class="timeline-company">BOTIMARKET</span>
+							</div>
+							<span class="timeline-date" data-i18n="exp.4.date">05/2023 – 07/2024</span>
+						</div>
+						<ul class="timeline-bullets">
+							<li data-i18n-html="exp.4.b1">Built inventory web apps (<strong>PHP, MySQL, JS</strong>) and data workflows with <strong>Python</strong> and <strong>Airflow</strong>.</li>
+						</ul>
+						<div class="tag-list" style="margin-top: 0.75rem;">
+							<span class="tag"><i class="devicon-php-plain colored"></i> PHP</span>
+							<span class="tag"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+							<span class="tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+							<span class="tag"><i class="devicon-apacheairflow-plain colored"></i> Airflow</span>
+						</div>
+					</article>
+
+					<!-- Role 5 -->
+					<article class="timeline-item">
+						<div class="timeline-header">
+							<div class="timeline-title">
+								<h3 data-i18n="exp.5.title">ATM Support Specialist</h3>
+								<span class="timeline-company">AXON</span>
+							</div>
+							<span class="timeline-date" data-i18n="exp.5.date">11/2016 – 12/2023</span>
+						</div>
+						<ul class="timeline-bullets">
+							<li data-i18n-html="exp.5.b1">7+ years supporting critical banking <strong>ATM infrastructure</strong> — diagnostics, incidents, and on-site coordination.</li>
+						</ul>
+						<div class="tag-list" style="margin-top: 0.75rem;">
+							<span class="tag" data-i18n="exp.5.tag1">Banking Infrastructure</span>
+							<span class="tag" data-i18n="exp.5.tag2">Incident Resolution</span>
+							<span class="tag" data-i18n="exp.5.tag3">Hardware &amp; Software</span>
+						</div>
+					</article>
+				</div>
 			</section>
-		</div><br>
-		<div>
-			<center>
-				<h2 style="color: white;">My Certifications</h2>
-			</center>
-			<div class="image-container">
-				<a href="https://www.credly.com/badges/d43320ad-347e-4d56-ace5-219ec9c43b91/public_url" class="imagen"
-					title="Python Essentials 2">
-					<img src="images/pythonE2.png" class="image_circle" alt="Python" />
-				</a>
-				<a href="https://www.scrumstudy.com/certification/verify?type=SFC&number=1027898" class="imagen"
-					title="Scrum Fundamentals">
-					<img src="images/scrum.png" class="image_circle" alt="" />
-				</a>
-				<a href="https://www.credly.com/badges/3f270497-e523-4f0d-8939-d9bb6181fac8/linked_in_profile"
-					class="imagen" title="Cloud Practitioner (CQ)">
-					<img src="images/AWS_Cloud_Quest.png" class="image_circle" alt="" />
-				</a>
-				<a href="https://www.datacamp.com/certificate/DEA0010607206045" class="imagen"
-					title="Data Engineer Associate">
-					<img src="images/DE_Associate.png" class="image_circle" alt="" />
-				</a>
-				<a href="https://www.datacamp.com/certificate/DE0012007551077" class="imagen" title="Data Engineer">
-					<img src="images/DE.png" class="image_circle" alt="" />
-				</a>
 
-			</div>
+			<!-- Technical Skills Grid -->
+			<section id="skills" class="section-block">
+				<div class="section-heading">
+					<span class="section-eyebrow" data-i18n="skills.eyebrow">Tech Stack</span>
+					<h2 data-i18n="skills.heading">Technical Skills</h2>
+					<p data-i18n="skills.subtitle">Core technologies I use to design, build, automate, and ship reliable systems.</p>
+				</div>
+
+				<div class="skills-grid">
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-sitemap"></i></span>
+							<h3 data-i18n="skills.cat.backend">Backend &amp; Architecture</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="fas fa-plug"></i> REST</span>
+							<span class="tag"><i class="fas fa-code"></i> SOAP</span>
+							<span class="tag tag-accent"><i class="devicon-grpc-plain"></i> gRPC / Protobuf</span>
+							<span class="tag tag-accent"><i class="fas fa-project-diagram"></i> Temporal</span>
+							<span class="tag"><i class="fas fa-undo-alt"></i> Saga Pattern</span>
+							<span class="tag">TM Forum ODA</span>
+							<span class="tag"><i class="devicon-apachekafka-original"></i> Kafka</span>
+							<span class="tag">Debezium</span>
+							<span class="tag">Outbox</span>
+							<span class="tag">Apicurio</span>
+							<span class="tag">Apisix</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-code"></i></span>
+							<h3 data-i18n="skills.cat.langs">Languages &amp; Frameworks</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="devicon-java-plain colored"></i> Java (Quarkus)</span>
+							<span class="tag tag-accent"><i class="devicon-python-plain colored"></i> Python (FastAPI)</span>
+							<span class="tag"><i class="fas fa-database"></i> SQL</span>
+							<span class="tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+							<span class="tag"><i class="devicon-go-plain colored"></i> Go</span>
+							<span class="tag"><i class="devicon-php-plain colored"></i> PHP</span>
+							<span class="tag">4GL</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-vial"></i></span>
+							<h3 data-i18n="skills.cat.automation">Automation &amp; Data</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="devicon-playwright-plain colored"></i> Playwright</span>
+							<span class="tag"><i class="devicon-puppeteer-plain colored"></i> Puppeteer</span>
+							<span class="tag"><i class="fas fa-spider"></i> Apify / Cheerio</span>
+							<span class="tag tag-accent"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+							<span class="tag"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+							<span class="tag">Informix</span>
+							<span class="tag"><i class="devicon-apacheairflow-plain colored"></i> Airflow</span>
+							<span class="tag">dbt</span>
+							<span class="tag">DBeaver</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-cloud"></i></span>
+							<h3 data-i18n="skills.cat.devops">DevOps &amp; Tools</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag"><i class="devicon-git-plain colored"></i> Git</span>
+							<span class="tag tag-accent"><i class="devicon-azuredevops-plain colored"></i> Azure DevOps</span>
+							<span class="tag"><i class="fas fa-infinity"></i> CI/CD</span>
+							<span class="tag"><i class="devicon-docker-plain colored"></i> Docker</span>
+							<span class="tag"><i class="devicon-amazonwebservices-plain-wordmark colored"></i> AWS</span>
+							<span class="tag"><i class="devicon-jira-plain colored"></i> Jira</span>
+							<span class="tag">Scrum</span>
+							<span class="tag">Power BI</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-robot"></i></span>
+							<h3 data-i18n="skills.cat.ai">AI Development Tools</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="fas fa-bolt"></i> Cursor</span>
+							<span class="tag tag-accent"><i class="fas fa-star"></i> Antigravity</span>
+							<span class="tag">Kiro</span>
+							<span class="tag tag-accent"><i class="fas fa-terminal"></i> Claude Code</span>
+							<span class="tag"><i class="devicon-github-original"></i> Copilot</span>
+							<span class="tag">SDD &amp; BMAD</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Compact Dark Projects Grid -->
+			<section id="projects" class="section-block">
+				<div class="section-heading">
+					<span class="section-eyebrow" data-i18n="proj.eyebrow">Showcase</span>
+					<h2 data-i18n="proj.heading">Selected Projects &amp; Case Studies</h2>
+					<p data-i18n="proj.subtitle">Backend architecture, E2E automation, web scraping, and ELT pipelines.</p>
+				</div>
+
+				<div class="projects-grid">
+					<!-- New Card 1: Backend Distributed Systems -->
+					<article class="project-card">
+						<div class="project-media project-media--icon project-media--backend">
+							<span class="project-badge" data-i18n="proj.b1.date">Backend • Distributed</span>
+							<div class="project-icon-row">
+								<i class="devicon-quarkus-plain colored" title="Quarkus"></i>
+								<i class="devicon-grpc-plain" title="gRPC"></i>
+								<i class="fas fa-project-diagram" style="color:#34d399;" title="Temporal"></i>
+								<i class="devicon-apachekafka-original" title="Kafka"></i>
+							</div>
+						</div>
+						<div class="project-body">
+							<h3 data-i18n="proj.b1.title">Saga Orchestration &amp; gRPC Microservices</h3>
+							<p data-i18n="proj.b1.desc">Cross-service workflows on TM Forum ODA using Temporal workers, Protobuf contracts, Saga compensations, Debezium, and Outbox pattern.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag tag-accent">Quarkus</span>
+									<span class="tag">gRPC</span>
+									<span class="tag">Temporal</span>
+									<span class="tag">Saga</span>
+								</div>
+								<a href="#experience" class="project-link project-link--muted scrolly" data-i18n="proj.cta.details">View Experience</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- New Card 2: Playwright Automation -->
+					<article class="project-card">
+						<div class="project-media project-media--icon project-media--qa">
+							<span class="project-badge" data-i18n="proj.b2.date">QA • Automation</span>
+							<div class="project-icon-row">
+								<i class="devicon-playwright-plain colored" title="Playwright"></i>
+								<i class="devicon-typescript-plain colored" title="TypeScript"></i>
+								<i class="fas fa-check-double" style="color:#38bdf8;" title="Happy Paths"></i>
+							</div>
+						</div>
+						<div class="project-body">
+							<h3 data-i18n="proj.b2.title">Playwright Happy-Path E2E Automation</h3>
+							<p data-i18n="proj.b2.desc">Automated end-to-end test flows validating critical user journeys, API contracts, and regression checks integrated into CI/CD pipelines.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag tag-accent">Playwright</span>
+									<span class="tag">E2E</span>
+									<span class="tag">Happy Paths</span>
+								</div>
+								<a href="#experience" class="project-link project-link--muted scrolly" data-i18n="proj.cta.details">View Experience</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- New Card 3: Banking SOAP to REST -->
+					<article class="project-card">
+						<div class="project-media project-media--icon project-media--migration">
+							<span class="project-badge" data-i18n="proj.b3.date">Backend • Migration</span>
+							<div class="project-icon-row">
+								<i class="devicon-python-plain colored" title="Python"></i>
+								<i class="devicon-fastapi-plain colored" title="FastAPI"></i>
+								<i class="fas fa-exchange-alt" style="color:#c084fc;" title="SOAP to REST"></i>
+							</div>
+						</div>
+						<div class="project-body">
+							<h3 data-i18n="proj.b3.title">Banking SOAP → REST API Migration</h3>
+							<p data-i18n="proj.b3.desc">Modernized legacy SOAP/C# banking services into REST APIs with Python/FastAPI, integrated with Informix databases and 4GL programs.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag tag-accent">FastAPI</span>
+									<span class="tag">SOAP→REST</span>
+									<span class="tag">Informix</span>
+								</div>
+								<a href="#experience" class="project-link project-link--muted scrolly" data-i18n="proj.cta.details">View Experience</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- Public Project 1: Apify -->
+					<article class="project-card">
+						<a href="https://console.apify.com/view/runs/bYmCgA6iPs3pZKE8D" target="_blank"
+							rel="noopener noreferrer" class="project-media">
+							<span class="project-badge" data-i18n="proj.1.date">Web Scraping</span>
+							<img src="images/exampleCheerioApify.png" alt="Apify E-commerce Scraper preview" />
+						</a>
+						<div class="project-body">
+							<h3 data-i18n="proj.1.title">Apify E-commerce Scraper</h3>
+							<p data-i18n="proj.1.short">Crawler with dynamic pagination, LD+JSON parsing, keyword filtering, proxy rotation, retry logic, and normalized output schema.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag">Apify</span>
+									<span class="tag">Cheerio</span>
+									<span class="tag">LD+JSON</span>
+								</div>
+								<a href="https://console.apify.com/view/runs/bYmCgA6iPs3pZKE8D" target="_blank"
+									rel="noopener noreferrer" class="project-link" data-i18n="proj.1.cta">View Live Scraper</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- Public Project 2: Pandas -->
+					<article class="project-card">
+						<a href="https://deepnote.com/app/film-data-management-project/Data-cleaning-with-Pandas-9fedf1da-d519-4e3a-9f03-5cc227c7f4f5"
+							target="_blank" rel="noopener noreferrer" class="project-media">
+							<span class="project-badge" data-i18n="proj.2.date">Data Cleaning</span>
+							<img src="images/clean-pandas.png" alt="Movies data cleaning notebook preview" />
+						</a>
+						<div class="project-body">
+							<h3 data-i18n="proj.2.title">Movies Data Cleaning (Pandas)</h3>
+							<p data-i18n-html="proj.2.desc">Standardizes movie rating datasets, handles missing values, and prepares coherent analysis-ready data in Deepnote.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag">Python</span>
+									<span class="tag">Pandas</span>
+									<span class="tag">Deepnote</span>
+								</div>
+								<a href="https://deepnote.com/app/film-data-management-project/Data-cleaning-with-Pandas-9fedf1da-d519-4e3a-9f03-5cc227c7f4f5"
+									target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="proj.2.cta">View Project</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- Public Project 3: ELT EL -->
+					<article class="project-card">
+						<a href="https://github.com/wlsr/bcb-data-scraper.git" target="_blank"
+							rel="noopener noreferrer" class="project-media">
+							<span class="project-badge" data-i18n="proj.3.date">ELT • Extract</span>
+							<img src="images/extract_bcb.PNG" alt="BCB Exchange Rates scraper preview" />
+						</a>
+						<div class="project-body">
+							<h3 data-i18n="proj.3.title">Exchange Rates Extraction</h3>
+							<p data-i18n-html="proj.3.desc">Extracts financial exchange rates from the Central Bank of Bolivia and automates cleaning and loading for ELT.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag">Python</span>
+									<span class="tag">Automation</span>
+									<span class="tag">ELT</span>
+								</div>
+								<a href="https://github.com/wlsr/bcb-data-scraper.git" target="_blank"
+									rel="noopener noreferrer" class="project-link" data-i18n="proj.3.cta">View Project</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- Public Project 4: ELT T -->
+					<article class="project-card">
+						<a href="https://github.com/wlsr/transform_bcb_data.git" target="_blank"
+							rel="noopener noreferrer" class="project-media">
+							<span class="project-badge" data-i18n="proj.4.date">ELT • Transform</span>
+							<img src="images/transform_exchanges_bcb.PNG" alt="dbt transformation models preview" />
+						</a>
+						<div class="project-body">
+							<h3 data-i18n="proj.4.title">Exchange Rates Transform (dbt)</h3>
+							<p data-i18n-html="proj.4.desc">Builds structured SQL/dbt view models to restructure and normalize exchange-rate datasets for analytics.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag">dbt</span>
+									<span class="tag">SQL</span>
+									<span class="tag">Modeling</span>
+								</div>
+								<a href="https://github.com/wlsr/transform_bcb_data.git" target="_blank"
+									rel="noopener noreferrer" class="project-link" data-i18n="proj.4.cta">View Project</a>
+							</div>
+						</div>
+					</article>
+
+					<!-- Public Project 5: BI -->
+					<article class="project-card">
+						<a href="https://github.com/wlsr/transform_bcb_data/tree/main/reports" target="_blank"
+							rel="noopener noreferrer" class="project-media">
+							<span class="project-badge" data-i18n="proj.5.date">BI • Visualization</span>
+							<img src="images/Visualitation.PNG" alt="Power BI exchange rates dashboard preview" />
+						</a>
+						<div class="project-body">
+							<h3 data-i18n="proj.5.title">Exchange Rates Dashboard</h3>
+							<p data-i18n-html="proj.5.desc">Interactive Power BI dashboard visualizing trends, stability patterns, and volatility across exchange rates.</p>
+							<div class="project-footer">
+								<div class="tag-list">
+									<span class="tag">Power BI</span>
+									<span class="tag">Analytics</span>
+									<span class="tag">BI</span>
+								</div>
+								<a href="https://github.com/wlsr/transform_bcb_data/tree/main/reports" target="_blank"
+									rel="noopener noreferrer" class="project-link" data-i18n="proj.5.cta">View Project</a>
+							</div>
+						</div>
+					</article>
+				</div>
+			</section>
 		</div>
 
-		<!-- Footer -->
-		<footer id="footer">
-			<section class="split contact">
-				<section class="alt">
-					<h3>Location</h3>
-					<p>Cochabamba, Bolivia</p>
-				</section>
-				<section>
-					<h3>Phone</h3>
-					<p>(+591) 79968653 </p>
-				</section>
-				<section>
-					<h3>Email</h3>
-					<p><a href="mailto:lsrev311@gmail.com">lsrev311@gmail.com</a></p>
-				</section>
-				<section>
-					<h3>Social</h3>
-					<ul class="icons alt">
-						<li><a href="https://www.linkedin.com/in/leonardo-siangas-revollo/"
-								class="icon brands alt fa-linkedin"><span class="label">Linkedin</span></a></li>
-						<li><a href="https://github.com/wlsr" class="icon brands alt fa-github"><span
-									class="label">GitHub</span></a></li>
-						<li><a href="https://wa.me/59179968653" class="icon brands alt fa-whatsapp"><span
-									class="label">Whastapp></span></a></li>
-					</ul>
-				</section>
-				<section>
-					<h3>Availability</h3>
-					<p>
-						Remote opportunities, contributing to software, data, and
-						automation solutions.
-					</p>
-				</section>
-			</section>
+		<!-- Certifications -->
+		<section class="certifications-section">
+			<h2 data-i18n="cert.heading">Certifications</h2>
+			<p class="cert-subtitle" data-i18n="cert.subtitle">Continuous learning across backend, cloud, data engineering, and AI.</p>
+			<div class="cert-grid">
+				<div class="cert-card">
+					<div class="cert-card-icon"><i class="fas fa-brain"></i></div>
+					<span class="cert-title">Introduction to Agent Skills</span>
+					<span class="cert-meta">Anthropic &bull; 07/2026</span>
+				</div>
+				<div class="cert-card">
+					<div class="cert-card-icon"><i class="fas fa-magic"></i></div>
+					<span class="cert-title">AI Fluency</span>
+					<span class="cert-meta">Anthropic &bull; 07/2026</span>
+				</div>
+				<div class="cert-card">
+					<div class="cert-card-icon"><i class="fas fa-robot"></i></div>
+					<span class="cert-title">Claude 101</span>
+					<span class="cert-meta">Anthropic &bull; 05/2026</span>
+				</div>
+				<a href="https://www.datacamp.com/certificate/DE0012007551077" target="_blank"
+					rel="noopener noreferrer" class="cert-card" title="Data Engineer">
+					<img src="images/DE.png" alt="DataCamp Data Engineer badge" />
+					<span class="cert-title">Data Engineer</span>
+					<span class="cert-meta">DataCamp &bull; 08/2024</span>
+				</a>
+				<a href="https://www.datacamp.com/certificate/DEA0010607206045" target="_blank"
+					rel="noopener noreferrer" class="cert-card" title="Data Engineer Associate">
+					<img src="images/DE_Associate.png" alt="DataCamp Data Engineer Associate badge" />
+					<span class="cert-title">Data Engineer Associate</span>
+					<span class="cert-meta">DataCamp &bull; 2024</span>
+				</a>
+				<a href="https://www.credly.com/badges/3f270497-e523-4f0d-8939-d9bb6181fac8/linked_in_profile"
+					target="_blank" rel="noopener noreferrer" class="cert-card"
+					title="AWS Cloud Practitioner Essentials">
+					<img src="images/AWS_Cloud_Quest.png" alt="AWS Cloud Practitioner badge" />
+					<span class="cert-title">AWS Cloud Practitioner</span>
+					<span class="cert-meta">AWS &bull; 05/2024</span>
+				</a>
+				<a href="https://www.credly.com/badges/d43320ad-347e-4d56-ace5-219ec9c43b91/public_url" target="_blank"
+					rel="noopener noreferrer" class="cert-card" title="Python Essentials 2">
+					<img src="images/pythonE2.png" alt="Python Essentials 2 badge" />
+					<span class="cert-title">Python Essentials 2</span>
+					<span class="cert-meta">Cisco &bull; 04/2024</span>
+				</a>
+				<a href="https://www.scrumstudy.com/certification/verify?type=SFC&number=1027898" target="_blank"
+					rel="noopener noreferrer" class="cert-card" title="Scrum Fundamentals Certified">
+					<img src="images/scrum.png" alt="Scrum Fundamentals Certified badge" />
+					<span class="cert-title">Scrum Fundamentals (SFC)</span>
+					<span class="cert-meta">SCRUMstudy &bull; 04/2024</span>
+				</a>
+			</div>
+		</section>
+
+		<!-- Compact Modern Dark Footer -->
+		<footer class="site-footer" id="contact">
+			<div class="footer-grid">
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.location">Location</span></span>
+					<span class="footer-value">Cochabamba, Bolivia</span>
+				</div>
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-phone-alt"></i> <span data-i18n="footer.phone">Phone</span></span>
+					<span class="footer-value"><a href="tel:+59179968653">(+591) 79968653</a></span>
+				</div>
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-envelope"></i> <span data-i18n="footer.email">Email</span></span>
+					<span class="footer-value"><a href="mailto:lsrev311@gmail.com">lsrev311@gmail.com</a></span>
+				</div>
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-share-alt"></i> <span data-i18n="footer.social">Social</span></span>
+					<div class="footer-social">
+						<a href="https://www.linkedin.com/in/leonardo-siangas-revollo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+						<a href="https://github.com/wlsr" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+						<a href="https://wa.me/59179968653" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+					</div>
+				</div>
+				<div class="footer-item footer-item--wide">
+					<span class="footer-label"><i class="fas fa-globe"></i> <span data-i18n="footer.availability">Availability</span></span>
+					<p class="footer-value" data-i18n="footer.availability.text">Ready to deliver impact from day one across backend systems, distributed architectures, E2E automation, and data engineering. Preferably remote or hybrid.</p>
+				</div>
+			</div>
 		</footer>
 
 		<!-- Copyright -->
 		<div id="copyright">
+			<ul>
+				<li>&copy; 2026 Leonardo Siangas Revollo</li>
+				<li data-i18n="footer.copyright.role">Software Engineering &bull; Distributed Systems &bull; Automation &amp; Data</li>
+			</ul>
 		</div>
 
-		</div>
+	</div>
 
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
+	<!-- Modern Visitor Counter -->
+	<div class="visitor-counter" aria-label="Portfolio visitor count" data-i18n-title="vc.title" title="Total portfolio views">
+		<span class="status-dot"></span>
+		<i class="fas fa-eye vc-icon" aria-hidden="true"></i>
+		<span id="visitor-count" class="vc-count">—</span>
+		<span class="vc-label" data-i18n="vc.label">views</span>
+	</div>
 
-	</body>
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+	<script src="assets/js/visitor-counter.js"></script>
+	<script src="assets/js/i18n.js"></script>
 
-	</html>
+</body>
+
+</html>

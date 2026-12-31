@@ -4,172 +4,229 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 
 <head>
-	<title>About Me</title>
+	<title>About Me | Leonardo Siangas Revollo</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description"
+		content="About Leonardo Siangas Revollo — Software Engineer specializing in Distributed Systems, REST/gRPC microservices, Temporal, Playwright automation, and Data Engineering." />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 	<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/custom.css" />
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" />
 	</noscript>
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-	<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
 </head>
 
-<body class="is-preload">
+<body class="is-preload" data-page-title="about.title">
+
+	<!-- Language Switcher -->
+	<div class="lang-switcher" role="group" aria-label="Language selector">
+		<button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+		<button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+	</div>
 
 	<!-- Wrapper -->
 	<div id="wrapper">
 
 		<!-- Header -->
 		<header id="header">
-			<a href="index.html" class="logo" style="color: rgb(9, 172, 23)"> Leonardo Siangas Revollo</a>
+			<a href="index.html" class="logo">Leonardo Siangas Revollo</a>
 		</header>
 
 		<!-- Nav -->
 		<nav id="nav">
 			<ul class="links">
-				<li class="active"><a href="index.html">Projects</a></li>
-				<li><a href="#">About Me</a></li>
+				<li><a href="index.html" data-i18n="nav.portfolio">Portfolio</a></li>
+				<li class="active"><a href="about.html" data-i18n="nav.about">About Me</a></li>
 			</ul>
 			<ul class="icons">
-				<li><a href="https://www.linkedin.com/in/leonardo-siangas-revollo/"
-						class="icon brands alt fa-linkedin"><span class="label">Linkedin</span></a></li>
-				<li><a href="https://github.com/wlsr" class="icon brands alt fa-github"><span
-							class="label">GitHub</span></a></li>
-				<li><a href="https://wa.me/59179968653" class="icon brands alt fa-whatsapp"><span
-							class="label">Whastapp</span></a></li>
+				<li><a href="https://www.linkedin.com/in/leonardo-siangas-revollo/" target="_blank" rel="noopener noreferrer"
+						class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+				<li><a href="https://github.com/wlsr" target="_blank" rel="noopener noreferrer"
+						class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+				<li><a href="https://wa.me/59179968653" target="_blank" rel="noopener noreferrer"
+						class="icon brands alt fa-whatsapp"><span class="label">WhatsApp</span></a></li>
 			</ul>
 		</nav>
 
 		<!-- Main -->
 		<div id="main">
 
-			<!-- Post -->
 			<section class="post">
-				<header class="majorx">
-					<h2>Data Engineer | Web Scraping Specialist</h2>
-				</header>
-				<p>
-					I am a <strong>Systems Engineer</strong> with a strong focus on <strong>Data Engineering and Web
-						Scraping</strong>.
-					I specialize in building <strong>scalable and resilient data extraction pipelines</strong>,
-					transforming raw data
-					into structured, high-quality datasets ready for analysis and downstream processes.
-				</p>
-
-				<p>
-					I have hands-on experience developing <strong>production-ready scraping solutions using Apify and
-						Crawlee (Cheerio, Puppeteer)</strong>,
-					including pagination handling, keyword filtering, and data extraction from <strong>APIs, DOM
-						parsing, and structured sources (LD+JSON)</strong>.
-					I also contribute to <strong>development, QA, and deployment</strong> of these solutions, ensuring
-					reliability, data quality, and maintainable code in production environments.
-				</p>
-
-				<p>
-					In the banking sector, I have worked on <strong>API development and data processing</strong>,
-					ensuring data consistency and reliability. Additionally, I built data pipelines for market analysis
-					in the pharmaceutical industry, combining scraping, cleaning, and transformation processes.
-				</p>
-
-				<p>
-					I bring a <strong>data engineering mindset</strong> to every project: clean outputs, scalable
-					architecture, and efficient data workflows. I am currently looking for <strong>remote
-						opportunities</strong> where I can contribute with automation, data extraction, and pipeline
-					development.
-				</p>
-
-				<p>I know a variety of tools and languages, including: </p>
-
-				<ul>
-					<li><strong>Languages:</strong> Python, SQL, JavaScript, PHP</li>
-
-					<li><strong>Web Scraping:</strong> Apify, Crawlee (Cheerio, Puppeteer), BeautifulSoup</li>
-
-					<li><strong>Data Engineering:</strong> Pandas, NumPy, Apache Spark, Kafka, dbt, Airflow</li>
-
-					<li><strong>APIs & Backend:</strong> FastAPI</li>
-
-					<li><strong>Databases:</strong> PostgreSQL, MySQL, Informix</li>
-
-					<li><strong>Cloud & Storage:</strong> AWS, Snowflake</li>
-
-					<li><strong>DevOps:</strong> Docker, Git, GitHub</li>
-				</ul>
-
-				<div>
-					<center><img src="images/LinkedIn.jpg" alt="" class="responsive-image" /></center>
+				<div class="section-heading">
+					<span class="section-eyebrow" data-i18n="about.eyebrow">Profile</span>
+					<h2 data-i18n="about.heading">Software Engineer</h2>
+					<p data-i18n="about.subtitle">Distributed Systems &bull; Automation &bull; Data Engineering</p>
 				</div>
-				<p>
-					In addition, I have over seven years of experience in the banking sector working with
-					<strong>ATMs</strong>.
-					I was responsible for hardware maintenance, software configuration, and on-site technical support
-					across multiple cities.
+
+				<p data-i18n-html="about.p1">
+					I build resilient backend systems and microservices (<strong>REST, gRPC, Quarkus, Temporal, Saga, Kafka</strong>),
+					automate critical happy paths with <strong>Playwright</strong>, and turn messy data into reliable pipelines.
 				</p>
 
-				<p>
-					This experience strengthened my <strong>problem-solving skills, autonomy, and ownership</strong>,
-					as well as my ability to manage client requirements and ensure service quality through structured
-					diagnostic reporting.
+				<p data-i18n-html="about.p2">
+					Before backend, I led a large-scale web scraping team, migrated legacy banking APIs to <strong>Python/FastAPI</strong>,
+					and spent 7+ years supporting critical ATM infrastructure. Today I combine that engineering foundation with
+					AI-assisted workflows (<strong>Cursor, Antigravity, Kiro, Claude Code</strong>) to ship faster without compromising quality.
 				</p>
 
-				<p>
-					<strong>Hobbies:</strong> Playing soccer, watching movies and TV series, following Formula 1, and
-					spending time with my family.
+				<div class="profile-photo-wrap">
+					<img src="images/LinkedIn.jpg" alt="Leonardo Siangas Revollo" />
+				</div>
+
+				<h3 data-i18n="about.edu.heading">Education &amp; Languages</h3>
+				<div class="edu-grid">
+					<div class="edu-card">
+						<h4 data-i18n="about.edu.1.title">Systems Engineering</h4>
+						<p>Universidad Mayor de San Simón</p>
+						<span class="edu-year">2011 – 2017</span>
+					</div>
+					<div class="edu-card">
+						<h4>Data Engineer</h4>
+						<p>DataCamp</p>
+						<span class="edu-year">04/2024 – 09/2024</span>
+					</div>
+					<div class="edu-card">
+						<h4 data-i18n="about.edu.3.title">Languages</h4>
+						<p data-i18n="about.edu.3.desc">Spanish (Native) &bull; English (B1) &bull; Portuguese (A1)</p>
+						<span class="edu-year">Cochabamba, Bolivia</span>
+					</div>
+				</div>
+
+				<h3 data-i18n="about.tech.heading">Technical Summary</h3>
+				<div class="skills-grid" style="margin-bottom: 2rem;">
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-sitemap"></i></span>
+							<h3 data-i18n="skills.cat.backend">Backend &amp; Architecture</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="fas fa-plug"></i> REST</span>
+							<span class="tag">SOAP</span>
+							<span class="tag tag-accent"><i class="devicon-grpc-plain"></i> gRPC / Protobuf</span>
+							<span class="tag tag-accent"><i class="fas fa-project-diagram"></i> Temporal</span>
+							<span class="tag">Saga Pattern</span>
+							<span class="tag"><i class="devicon-apachekafka-original"></i> Kafka</span>
+							<span class="tag">Debezium</span>
+							<span class="tag">Outbox</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-code"></i></span>
+							<h3 data-i18n="about.tech.langs">Languages &amp; Data</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="devicon-java-plain colored"></i> Java (Quarkus)</span>
+							<span class="tag tag-accent"><i class="devicon-python-plain colored"></i> Python (FastAPI)</span>
+							<span class="tag"><i class="fas fa-database"></i> SQL</span>
+							<span class="tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+							<span class="tag"><i class="devicon-go-plain colored"></i> Go</span>
+							<span class="tag"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+							<span class="tag"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<div class="skill-card-header">
+							<span class="skill-icon"><i class="fas fa-vial"></i></span>
+							<h3 data-i18n="about.tech.devops">Automation, DevOps &amp; AI</h3>
+						</div>
+						<div class="tag-list">
+							<span class="tag tag-accent"><i class="devicon-playwright-plain colored"></i> Playwright</span>
+							<span class="tag"><i class="devicon-git-plain colored"></i> Git</span>
+							<span class="tag"><i class="devicon-azuredevops-plain colored"></i> Azure DevOps</span>
+							<span class="tag"><i class="devicon-docker-plain colored"></i> Docker</span>
+							<span class="tag"><i class="devicon-amazonwebservices-plain-wordmark colored"></i> AWS</span>
+							<span class="tag tag-accent">Cursor</span>
+							<span class="tag tag-accent">Antigravity</span>
+							<span class="tag tag-accent">Claude Code</span>
+						</div>
+					</div>
+				</div>
+
+				<h3 data-i18n="about.atm.heading">Banking &amp; Operations Background</h3>
+				<p data-i18n-html="about.atm.p">
+					Before focusing on backend and data engineering, I spent over seven years in the banking sector
+					supporting <strong>ATM infrastructure</strong> across financial institutions — handling fault
+					diagnosis, incident resolution, hardware maintenance, and direct coordination with banking teams.
+					That foundation shaped my strong sense of ownership, calm troubleshooting under pressure, and
+					structured engineering mindset.
 				</p>
-				<div class="image-container">
-					<img src="images/formula1.png" class="image_small" alt="Formula 1" />
-					<img src="images/futbol.png" class="image_small" alt="Futbol" />
-					<img src="images/grill.png" class="image_small" alt="Grill" />
-					<img src="images/movies.png" class="image_small" alt="Movies" />
+
+				<h3 data-i18n="about.hobbies.heading">Beyond Code</h3>
+				<p data-i18n="about.hobbies.p">When I am away from the keyboard, I enjoy playing soccer, watching movies and series, following
+					Formula 1, grilling, and spending time with my family.</p>
+				<div class="hobbies-grid">
+					<div class="hobby-item">
+						<img src="images/formula1.png" alt="Formula 1" />
+						<span data-i18n="about.hobbies.f1">Formula 1</span>
+					</div>
+					<div class="hobby-item">
+						<img src="images/futbol.png" alt="Soccer" />
+						<span data-i18n="about.hobbies.soccer">Soccer</span>
+					</div>
+					<div class="hobby-item">
+						<img src="images/grill.png" alt="Grill" />
+						<span data-i18n="about.hobbies.grill">Grill</span>
+					</div>
+					<div class="hobby-item">
+						<img src="images/movies.png" alt="Movies" />
+						<span data-i18n="about.hobbies.movies">Movies</span>
+					</div>
 				</div>
 			</section>
-			<!--<div class="badge-base LI-profile-badge" data-locale="es_ES" data-size="medium" data-theme="light" data-type="VERTICAL" data-vanity="leonardo-siangas-revollo" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://bo.linkedin.com/in/leonardo-siangas-revollo?trk=profile-badge">Leonardo Siangas Revollo</a></div>-->
+
 		</div>
 
-		<!-- Footer -->
-		<footer id="footer">
-			<section class="split contact">
-				<section class="alt">
-					<h3>Location</h3>
-					<p>Cochabamba, Bolivia</p>
-				</section>
-				<section>
-					<h3>Phone</h3>
-					<p>(+591) 79968653 </p>
-				</section>
-				<section>
-					<h3>Email</h3>
-					<p><a href="mailto:lsrev311@gmail.com">lsrev311@gmail.com</a></p>
-				</section>
-				<section>
-					<h3>Social</h3>
-					<ul class="icons alt">
-						<li><a href="https://www.linkedin.com/in/leonardo-siangas-revollo/"
-								class="icon brands alt fa-linkedin"><span class="label">Linkedin</span></a></li>
-						<li><a href="https://github.com/wlsr" class="icon brands alt fa-github"><span
-									class="label">GitHub</span></a></li>
-						<li><a href="https://wa.me/59179968653" class="icon brands alt fa-whatsapp"><span
-									class="label">Whastapp></span></a></li>
-					</ul>
-				</section>
-				<section class="post">
-					<h3>Availability</h3>
-					<p>
-						Available for freelance and full-time remote opportunities, contributing to software, data, and
-						automation solutions.
-					</p>
-				</section>
-			</section>
+		<!-- Compact Modern Dark Footer -->
+		<footer class="site-footer" id="contact">
+			<div class="footer-grid">
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.location">Location</span></span>
+					<span class="footer-value">Cochabamba, Bolivia</span>
+				</div>
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-phone-alt"></i> <span data-i18n="footer.phone">Phone</span></span>
+					<span class="footer-value"><a href="tel:+59179968653">(+591) 79968653</a></span>
+				</div>
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-envelope"></i> <span data-i18n="footer.email">Email</span></span>
+					<span class="footer-value"><a href="mailto:lsrev311@gmail.com">lsrev311@gmail.com</a></span>
+				</div>
+				<div class="footer-item">
+					<span class="footer-label"><i class="fas fa-share-alt"></i> <span data-i18n="footer.social">Social</span></span>
+					<div class="footer-social">
+						<a href="https://www.linkedin.com/in/leonardo-siangas-revollo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+						<a href="https://github.com/wlsr" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+						<a href="https://wa.me/59179968653" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+					</div>
+				</div>
+				<div class="footer-item footer-item--wide">
+					<span class="footer-label"><i class="fas fa-globe"></i> <span data-i18n="footer.availability">Availability</span></span>
+					<p class="footer-value" data-i18n="footer.availability.text">Ready to deliver impact from day one across backend systems, distributed architectures, E2E automation, and data engineering. Preferably remote or hybrid.</p>
+				</div>
+			</div>
 		</footer>
 
 		<!-- Copyright -->
 		<div id="copyright">
+			<ul>
+				<li>&copy; 2026 Leonardo Siangas Revollo</li>
+				<li data-i18n="footer.copyright.role">Software Engineering &bull; Distributed Systems &bull; Automation &amp; Data</li>
+			</ul>
 		</div>
 
+	</div>
+
+	<!-- Modern Visitor Counter -->
+	<div class="visitor-counter" aria-label="Portfolio visitor count" data-i18n-title="vc.title" title="Total portfolio views">
+		<span class="status-dot"></span>
+		<i class="fas fa-eye vc-icon" aria-hidden="true"></i>
+		<span id="visitor-count" class="vc-count">—</span>
+		<span class="vc-label" data-i18n="vc.label">views</span>
 	</div>
 
 	<!-- Scripts -->
@@ -180,6 +237,8 @@
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
+	<script src="assets/js/visitor-counter.js"></script>
+	<script src="assets/js/i18n.js"></script>
 
 </body>
 
